@@ -1,0 +1,7 @@
+{
+  "name": "MebelLuxe Marketplace & Brand Site",
+  "description": "A comprehensive furniture marketplace and brand platform featuring a full catalog, multi-language support (UZ, RU, EN), local payment integration (Click, Payme), and specialized portals for designers and dealers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
