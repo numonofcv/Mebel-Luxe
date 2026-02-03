@@ -12,7 +12,7 @@ const FeaturedCategories: React.FC = () => {
             <div className="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
                 <div className="space-y-4">
                     <div className="h-1.5 w-16 bg-blue-600 rounded-full"></div>
-                    <h2 className="text-5xl font-black tracking-tight text-slate-900 uppercase">Kategoriyalar</h2>
+                    <h2 className="text-3xl lg:text-5xl font-black tracking-tight text-slate-900 uppercase">Kategoriyalar</h2>
                 </div>
                 <Link to="/catalog" className="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 hover:text-blue-600 flex items-center group transition-colors">
                     <span>Barcha bo'limlar</span>

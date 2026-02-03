@@ -11,7 +11,7 @@ const PopularItems: React.FC = () => {
         <section className="bg-white py-32">
             <div className="container mx-auto px-4 lg:px-8">
                 <div className="flex justify-between items-baseline mb-20">
-                    <h2 className="text-5xl font-black tracking-tight uppercase italic">Hafta Xitlari</h2>
+                    <h2 className="text-3xl lg:text-5xl font-black tracking-tight uppercase italic">Hafta Xitlari</h2>
                     <Link to="/catalog" className="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 hover:text-blue-600 transition-colors">Barchasi</Link>
                 </div>
 

@@ -13,7 +13,7 @@ const BlogPreview: React.FC = () => {
             <div className="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
                 <div className="space-y-4">
                     <div className="h-1.5 w-16 bg-slate-900 rounded-full"></div>
-                    <h2 className="text-5xl font-black tracking-tight text-slate-900 uppercase">Dizayn Blog</h2>
+                    <h2 className="text-3xl lg:text-5xl font-black tracking-tight text-slate-900 uppercase">Dizayn Blog</h2>
                 </div>
                 <Link to="/blog" className="text-[10px] font-black uppercase tracking-[0.4em] text-slate-400 hover:text-blue-600 flex items-center group transition-colors">
                     <span>Barcha maqolalar</span>
@@ -27,7 +27,7 @@ const BlogPreview: React.FC = () => {
                         <div className="lg:w-1/2 aspect-[4/3] lg:aspect-auto overflow-hidden">
                             <img src={post.img} alt={post.title} className="w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-110" />
                         </div>
-                        <div className="lg:w-1/2 p-12 flex flex-col justify-between">
+                        <div className="lg:w-1/2 p-6 lg:p-12 flex flex-col justify-between">
                             <div className="space-y-6">
                                 <div className="flex items-center space-x-4 text-[10px] font-black uppercase tracking-widest text-blue-600">
                                     <Calendar size={14} />
@@ -36,7 +36,7 @@ const BlogPreview: React.FC = () => {
                                     <User size={14} />
                                     <span>Admin</span>
                                 </div>
-                                <h3 className="text-3xl font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-tight italic">
+                                <h3 className="text-2xl lg:text-3xl font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-tight italic">
                                     {post.title}
                                 </h3>
                             </div>

@@ -8,7 +8,7 @@ interface ContactFormProps {
 
 const ContactForm: React.FC<ContactFormProps> = ({ sent, handleContactSubmit }) => {
     return (
-        <form onSubmit={handleContactSubmit} className="bg-white p-12 lg:p-20 rounded-[4rem] border border-slate-100 shadow-2xl space-y-12 relative overflow-hidden">
+        <form onSubmit={handleContactSubmit} className="bg-white p-8 lg:p-20 rounded-[2.5rem] lg:rounded-[4rem] border border-slate-100 shadow-2xl space-y-12 relative overflow-hidden">
             {sent && (
                 <div className="absolute inset-0 bg-white/90 backdrop-blur-sm z-10 flex flex-col items-center justify-center space-y-6 text-center p-10 animate-in zoom-in-95">
                     <div className="w-20 h-20 bg-green-500 text-white rounded-full flex items-center justify-center shadow-xl shadow-green-500/20">

@@ -44,9 +44,9 @@ const FloatingChat: React.FC = () => {
     };
 
     return (
-        <div className="fixed bottom-8 right-8 z-[100]">
+        <div className="fixed bottom-4 right-4 lg:bottom-8 lg:right-8 z-[100]">
             {isOpen ? (
-                <div className="w-80 sm:w-96 bg-white rounded-[2.5rem] shadow-2xl border border-slate-100 flex flex-col overflow-hidden animate-in slide-in-from-bottom-4 duration-300">
+                <div className="w-[calc(100vw-2rem)] sm:w-96 bg-white rounded-[2rem] lg:rounded-[2.5rem] shadow-2xl border border-slate-100 flex flex-col overflow-hidden animate-in slide-in-from-bottom-4 duration-300">
                     <div className="bg-slate-900 p-6 text-white flex justify-between items-center">
                         <div className="flex items-center space-x-3">
                             <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center shadow-lg"><Bot size={20} /></div>

@@ -13,7 +13,7 @@ const TrustBadges: React.FC = () => {
         <section className="container mx-auto px-4 lg:px-8">
             <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
                 {badges.map((item, i) => (
-                    <div key={i} className="bg-white p-10 rounded-[2.5rem] border border-slate-100 flex flex-col space-y-6 hover:shadow-2xl hover:shadow-slate-100 transition-all group">
+                    <div key={i} className="bg-white p-6 lg:p-10 rounded-[2rem] lg:rounded-[2.5rem] border border-slate-100 flex flex-col space-y-6 hover:shadow-2xl hover:shadow-slate-100 transition-all group">
                         <div className="w-16 h-16 bg-slate-50 rounded-2xl text-blue-600 flex items-center justify-center group-hover:bg-blue-600 group-hover:text-white transition-all">
                             <item.icon size={28} />
                         </div>

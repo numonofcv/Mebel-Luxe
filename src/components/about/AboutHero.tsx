@@ -9,7 +9,7 @@ const AboutHero: React.FC = () => {
                     <Sparkles size={16} />
                     <span className="text-[10px] font-black uppercase tracking-[0.3em]">Bizning hikoyamiz</span>
                 </div>
-                <h1 className="text-6xl lg:text-8xl font-black italic tracking-tighter text-slate-900 leading-[0.9]">
+                <h1 className="text-4xl lg:text-8xl font-black italic tracking-tighter text-slate-900 leading-[0.9]">
                     MebelLuxe: Sifat va <span className="text-blue-600">Innovatsiya</span> maskani
                 </h1>
                 <p className="text-2xl text-slate-400 font-light leading-relaxed italic max-w-2xl mx-auto">

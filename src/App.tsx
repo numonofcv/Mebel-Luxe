@@ -33,9 +33,9 @@ const App: React.FC = () => {
         <WishlistProvider>
           <Router>
             <ScrollToTop />
-            <div className="min-h-screen flex flex-col bg-[#F8FAFC]">
+            <div className="min-h-screen flex flex-col bg-[#F8FAFC] overflow-x-hidden">
               <Navbar />
-              <main className="flex-grow pt-[140px] lg:pt-[180px]">
+              <main className="flex-grow pt-[140px] lg:pt-[180px] overflow-x-hidden">
                 <Routes>
                   <Route path="/" element={<Home />} />
                   <Route path="/catalog" element={<Catalog />} />

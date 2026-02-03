@@ -5,12 +5,12 @@ import { MapPin, Clock, Phone } from 'lucide-react';
 const ShowroomSection: React.FC = () => {
     return (
         <section className="container mx-auto px-4 lg:px-8">
-            <div className="bg-slate-900 rounded-[4rem] p-12 lg:p-28 relative overflow-hidden text-white flex flex-col lg:flex-row items-center justify-between gap-20">
+            <div className="bg-slate-900 rounded-[2rem] lg:rounded-[4rem] p-8 lg:p-28 relative overflow-hidden text-white flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-20">
                 <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10"></div>
                 <div className="relative z-10 lg:w-1/2 space-y-12">
                     <div className="space-y-6">
                         <div className="h-1.5 w-24 bg-blue-600 rounded-full"></div>
-                        <h2 className="text-6xl lg:text-8xl font-black leading-none tracking-tighter italic">Showroomga <br /> marhamat</h2>
+                        <h2 className="text-4xl lg:text-8xl font-black leading-none tracking-tighter italic">Showroomga <br /> marhamat</h2>
                     </div>
                     <p className="text-2xl text-slate-400 font-light leading-relaxed italic max-w-xl">
                         Marketplace mahsulotlarini o'z ko'zingiz bilan ko'ring. Toshkent markazidagi 2000 m² maydonga ega ko'rgazma zalimizda professional maslahat oling.

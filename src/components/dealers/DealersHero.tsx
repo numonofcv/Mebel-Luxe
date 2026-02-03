@@ -9,7 +9,7 @@ const DealersHero: React.FC = () => {
                     <Globe size={16} />
                     <span className="text-[10px] font-black uppercase tracking-[0.3em]">B2B Partnership</span>
                 </div>
-                <h1 className="text-6xl lg:text-8xl font-black italic tracking-tighter uppercase leading-[0.9]">Dilerlik <br /> <span className="text-blue-600">Imkoniyatlari</span></h1>
+                <h1 className="text-4xl lg:text-6xl font-black italic tracking-tighter uppercase leading-[0.9]">Dilerlik <br /> <span className="text-blue-600">Imkoniyatlari</span></h1>
                 <p className="text-2xl text-slate-400 font-light italic leading-relaxed max-w-2xl mx-auto">Sizning hududingizda bizning brendimizni taqdim eting. Muvaffaqiyatli biznesingizni biz bilan birga quring.</p>
             </div>
         </section>
